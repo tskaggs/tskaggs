@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hey ✌️
+
+🔭 With over sixteen years of experience as a software engineer and leader. I’m currently working on building AI coding tools and advising a few startups.
+
+💬 Available for software engineering and CTO/management work.
+
+⚡ Fun fact: I won a hackathon that flew me round-trip to Berlin from SF to do another hackathon which I lost.
+
+📫 How to reach me: On Linkedin or X.
 
 <!--
 **tskaggs/tskaggs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
